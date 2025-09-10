@@ -1,0 +1,34 @@
+{{ $item := .item }}
+{{ $has_attachments := partial "functions/has_attachments" $item }}
+
+<div class="pub-list-item view-citation" style="margin-bottom: 1rem">
+  <i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
+
+  <!-- 作者（不带链接，调用我们自定义的作者模板） -->
+  <span class="article-metadata li-cite-author">
+    {{ partial "page_metadata_authors" $item }}.
+  </span>
+
+  <!-- 标题（蓝色高亮，但不跳转链接） -->
+  <span class="pub-title" style="color:#276dab; font-weight:500;">
+    {{ $item.Title }}
+  </span>.
+
+  <!-- 出版地方（黑色加粗斜体）+ 卷号/期号/页码 + 年份 -->
+  {{ if $item.Params.publication }}
+    <span style="font-style: italic; font-weight: bold; color:#000;">
+      {{- $item.Params.publication -}}
+    </span>
+  {{ end }}
+  {{ if $item.Params.publication_short }}
+    , {{ $item.Params.publication_short }}
+  {{ end }}
+  , {{- $item.Date.Format "2006" -}}.
+
+  <!-- 附件按钮（DOI / PDF / Code 等） -->
+  {{ if $has_attachments }}
+  <div class="btn-links" style="margin-top: 0.1rem; line-height: 1;">
+    {{ partial "page_links" (dict "page" $item "is_list" 1) }}
+  </div>
+  {{ end }}
+</div>

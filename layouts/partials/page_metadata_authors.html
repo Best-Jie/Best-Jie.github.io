@@ -1,0 +1,8 @@
+{{/* 自定义作者渲染：只输出纯名字，不带链接 */}}
+{{ $authors := .Params.authors }}
+{{ if $authors }}
+  {{ $len := len $authors }}
+  {{ range $index, $author := $authors }}
+    {{ $author }}{{ if lt (add $index 1) $len }}, {{ end }}
+  {{ end }}
+{{ end }}

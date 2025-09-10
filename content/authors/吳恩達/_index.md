@@ -14,7 +14,7 @@ authors:
 superuser: false
 
 # Role/position
-role: Professor of Artificial Intelligence
+role: 研究员
 
 # Organizations/Affiliations
 organizations:

@@ -7,3 +7,20 @@
 .cta-group {
   justify-content: center;
 }
+
+/* 激活项：黄色文字 */
+#navbar-main .nav-link.active {
+  color: #ffcc00 !important;  /* Bootstrap 的黄色，也可以改成 #ffcc00 */
+  font-weight: bold;          /* 让它更显眼 */
+}
+
+/* 导航栏所有文字变成白色 */
+#navbar-main .nav-link,
+#navbar-main .navbar-brand {
+  color: #ffffff !important;  /* 菜单文字白色 */
+}
+
+/* 悬停时变色（可选） */
+#navbar-main .nav-link:hover {
+  color: #ffcc00 !important;  /* 悬停黄色 */
+}
