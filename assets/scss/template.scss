@@ -25,7 +25,17 @@
   color: #ffcc00 !important;  /* 悬停黄色 */
 }
 
+/* 作用于section的publication.html,调整标题的居左 */
 .publication-page h1 {
   text-align: left;
 }
 
+/*作用于publication的single.html,调整标题的*/
+.pub-title h1{
+  font-size: 1.5rem;      /* 字体小一点，可根据需要调整 */
+  font-weight: 400;        /* 不那么粗，正常粗细 */
+  line-height: 1.4;        /* 行高稍大一点，让文字分行更自然 */
+  word-break: break-word;  /* 超长单词换行 */
+  white-space: normal;     /* 默认换行 */
+  margin-bottom: 0.5rem;
+}
