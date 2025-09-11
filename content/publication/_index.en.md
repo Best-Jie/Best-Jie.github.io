@@ -1,5 +1,6 @@
 ---
 title: Publications
+header_align: "left"
 
 # Listing view
 view: publictions-citation

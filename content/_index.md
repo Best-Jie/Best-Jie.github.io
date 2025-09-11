@@ -55,38 +55,24 @@ sections:
   #     view: card
   #     columns: '1'
   
-  # - block: markdown
-  #   content:
-  #     title:
-  #     subtitle: ''
-  #     text:
-  #   design:
-  #     columns: '1'
-  #     background:
-  #       image: 
-  #         filename: coders.jpg
-  #         filters:
-  #           brightness: 1
-  #         parallax: false
-  #         position: center
-  #         size: cover
-  #         text_color_light: true
-  #     spacing:
-  #       padding: ['20px', '0', '20px', '0']
-  #     css_class: fullscreen
-
   - block: collection
+    id: home-publications
     content:
-      title: Latest Preprints
-      text: ""
+      title: "<span style='font-size: 0.75em; white-space: nowrap;'>Recent Publications</span>"
       count: 5
       filters:
         folders:
           - publication
-        publication_type: 'article'
     design:
-      view: citation
-      columns: '1'
+      view: publications-citation 
+      columns: '2'
+    extra:
+      footer: |
+        <div style="text-align: right; margin-top: 1rem;">
+          <a href="/publication/" style="color:#155287; font-weight: 500; text-decoration: none;">
+            
+          </a>
+        </div>
 
   # - block: markdown
   #   content:
