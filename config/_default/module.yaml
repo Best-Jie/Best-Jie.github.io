@@ -9,5 +9,8 @@
 #   - path: github.com/HugoBlox/hugo-blox-builder/modules/blox-plugin-netlify
 #   - path: github.com/HugoBlox/hugo-blox-builder/modules/blox-bootstrap/v5
 
+# imports:
+#   - path: github.com/HugoBlox/hugo-blox-builder/v5
+
 imports:
-  - path: github.com/HugoBlox/hugo-blox-builder/v5
+  - path: github.com/wowchemy/wowchemy-hugo-modules/v5
