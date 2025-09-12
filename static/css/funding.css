@@ -1,0 +1,69 @@
+/* 科研项目标题 */
+h2.project-title {
+  font-size: 32px !important;   /* 字号更大 */
+  font-weight: 400 !important;  /* 细一点 */
+  text-align: center !important;/* 居中 */
+  margin-bottom: 1rem !important;
+}
+
+/* ---- 可调：控制页面内容最大宽度（减少两边空白） ---- */
+.content,
+.article-container,
+.project-page {
+  max-width: 1200px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  padding-left: 20px !important;
+  padding-right: 20px !important;
+}
+/* ---- 表格基础 ---- */
+.project-table {
+  width: 100% !important; /* 表格占满父容器 */
+  border-collapse: collapse !important;
+  table-layout: fixed; /* 用 fixed 让 colgroup 宽度生效 */
+  font-size: 14px !important;
+  margin-top: 1rem !important;
+  margin-bottom: 2rem !important;
+}
+/* 按 col 设置宽度（按需调整百分比）*/
+.project-table col.col-time   { width: 13%; }
+.project-table col.col-name   { width: 50%; }
+.project-table col.col-source { width: 27%; }
+.project-table col.col-pi     { width: 10%; }/* 单元格样式 */
+.project-table th,
+.project-table td {
+  border: 1px solid #d0d0d0 !important;
+  padding: 10px 12px !important;
+  vertical-align: middle !important;
+  /* 先把常见的强制拆字行为取消 */
+  word-break: normal !important;
+  overflow-wrap: normal !important;
+}
+/* 表头样式 */
+.project-table thead th {
+  background-color: #bdbbbb !important;
+  color: #0a0a0a !important;
+  text-align: left !important;
+  white-space: nowrap !important;   /* 表头不拆行 */
+  word-break: keep-all !important;
+}  /* 防止 CJK 被拆成单字 */
+/* 关键：为不希望内部换行的列强制不换行 */
+/* 时间、经费来源、负责人列不换行；项目名称列允许换行 */
+.project-table td:nth-child(1),
+.project-table td:nth-child(3),
+.project-table td:nth-child(4),
+.project-table th:nth-child(1),
+.project-table th:nth-child(3),
+.project-table th:nth-child(4) {
+  white-space: nowrap !important;
+  word-break: keep-all !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+ } /* 如果真的超出，会显示省略号 */
+/* 项目名称列允许在单词/字符边界换行： */
+.project-table td:nth-child(2),
+.project-table th:nth-child(2) {
+  white-space: normal !important;
+  overflow-wrap: break-word !important;
+  word-break: break-word !important;
+}
